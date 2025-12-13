@@ -1,0 +1,6 @@
+RewriteEngine On
+RewriteBase /restApi/
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^index.php/(.*)$ index.php?route=$1 [QSA,L]
